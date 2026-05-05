@@ -31,7 +31,7 @@ kotlin-language = "2.3.20"
 ####################################################################################################
 ########################################   App Libraries   #########################################
 ####################################################################################################
-dokka = "2.1.0" # https://github.com/Kotlin/dokka/releases
+dokka = "2.2.0" # https://github.com/Kotlin/dokka/releases
 jetbrains-atomicfu = "0.31.0" # https://github.com/Kotlin/kotlinx-atomicfu/releases
 jetbrains-coroutines = "1.10.2" # https://github.com/Kotlin/kotlinx.coroutines/releases
 junit6 = "6.0.3" # https://github.com/junit-team/junit-framework/releases
